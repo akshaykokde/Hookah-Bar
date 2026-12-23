@@ -1,0 +1,10 @@
+{
+  "name": "Hookah Baar",
+  "description": "A browser-based hookah simulator controlled by hand gestures via webcam with real-time smoke physics and lounge ambience.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
